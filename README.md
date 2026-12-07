@@ -4,7 +4,7 @@ Recolección **automática** y visualización de los datos municipales de tráfi
 Dirección General de Tráfico (DGT) para **Marbella**, con serie histórica completa y
 comparativas frente a Málaga capital, la provincia de Málaga, Andalucía y España.
 
-**Dashboard en vivo:** https://ammaconsulting.github.io/observatorio-trafico-marbella/
+**Dashboard en vivo:** https://josehino.github.io/observatorio-trafico-marbella/
 
 ## ¿Qué datos incluye?
 

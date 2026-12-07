@@ -73,8 +73,8 @@ jobs:
             Cobertura actual por dataset:
             ${{ steps.new.outputs.anios }}
 
-            Dashboard:  https://ammaconsulting.github.io/observatorio-trafico-marbella/
-            Excel:      https://ammaconsulting.github.io/observatorio-trafico-marbella/Observatorio_Trafico_Marbella_DGT.xlsx
+            Dashboard:  https://josehino.github.io/observatorio-trafico-marbella/
+            Excel:      https://josehino.github.io/observatorio-trafico-marbella/Observatorio_Trafico_Marbella_DGT.xlsx
             Repositorio: https://github.com/JoseHino/observatorio-trafico-marbella
 
             (Aviso automático. Solo se envía cuando cambian las cifras, no en la
